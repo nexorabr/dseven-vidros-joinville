@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>D'Seven Vidros | Vidraçaria em Joinville</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--ink:#0e0f10;--ink2:#1a1c1e;--cu:#d27a3a;--cu2:#a85a22;--paper:#eeebe5;--mut:#5c5a55;--mutd:#a9a69f}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font-family:'Hanken Grotesk',sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.big{font-family:'Big Shoulders Display',sans-serif;text-transform:uppercase;line-height:.95;font-weight:900;letter-spacing:.01em}
+.wrap{width:min(1180px,100%);margin:0 auto;padding:0 22px}
+.btn{display:inline-block;background:var(--cu);color:var(--ink);font-weight:700;padding:16px 26px;text-decoration:none;font-size:17px}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff6}
+.lab{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--cu2);margin-bottom:14px}
+.dark .lab{color:var(--cu)}
+section{padding:72px 0}
+.dark{background:var(--ink);color:#fff}
+/* topo */
+.hero{background:var(--ink);color:#fff;padding:0}
+.hero .pic{height:62vw;min-height:290px;max-height:520px;overflow:hidden}
+.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .in{padding:36px 22px 52px}
+.hero h1{font-size:clamp(48px,13vw,120px);margin-bottom:20px}
+.hero h1 em{font-style:normal;color:var(--cu)}
+.hero p{max-width:520px;color:#d9d6d0;margin-bottom:26px}
+.hero .bt{display:flex;gap:12px;flex-wrap:wrap}
+.nota{background:var(--cu);color:var(--ink);padding:22px 0}
+.nota .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.nota b{font-family:'Big Shoulders Display';font-size:56px;line-height:1;font-weight:900}
+.nota span{font-weight:700;max-width:340px}
+@media(min-width:860px){
+.hero{display:grid;grid-template-columns:1.05fr 1fr;min-height:620px}
+.hero .pic{height:auto;max-height:none;order:2}
+.hero .in{padding:90px 6vw 90px max(22px,calc((100vw - 1180px)/2 + 22px));align-self:center}
+}
+/* serviços */
+.sv{display:grid;gap:0;margin-top:34px}
+.sv article{display:grid;gap:0;border-top:2px solid var(--ink)}
+.sv .ph{aspect-ratio:4/5;overflow:hidden}
+.sv .ph .pic{height:100%}
+.sv .ph img{width:100%;height:100%;object-fit:cover}
+.sv .tx{padding:22px 0 38px}
+.sv h3{font-size:42px;margin-bottom:10px}
+.sv .n{font-family:'Big Shoulders Display';font-weight:800;color:var(--cu2);font-size:20px}
+.sv p{color:var(--mut);max-width:460px}
+@media(min-width:860px){
+.sv article{grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:34px 0}
+.sv article:nth-child(even) .ph{order:2}
+.sv .ph{aspect-ratio:4/3}
+}
+h2{font-size:clamp(40px,9vw,76px);max-width:760px}
+/* galeria */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:34px}
+.gal .pic{aspect-ratio:1/1;overflow:hidden}
+.gal .pic.t{aspect-ratio:3/4;grid-row:span 1}
+.gal img{width:100%;height:100%;object-fit:cover}
+@media(min-width:860px){.gal{grid-template-columns:repeat(3,1fr);gap:12px}}
+/* passos */
+.ps{display:grid;gap:0;margin-top:34px}
+.ps div{border-top:1px solid #fff3;padding:26px 0}
+.ps b{font-family:'Big Shoulders Display';font-size:84px;line-height:.9;color:var(--cu);display:block;font-weight:900}
+.ps h3{font-size:32px;margin:6px 0 8px}
+.ps p{color:#cfccc6;max-width:420px}
+@media(min-width:860px){.ps{grid-template-columns:repeat(3,1fr);gap:36px}.ps div{border-top:2px solid var(--cu)}}
+/* avaliações */
+.av{display:grid;gap:18px;margin-top:34px}
+.av blockquote{background:#fff;padding:26px;border-left:6px solid var(--cu)}
+.av blockquote p{font-size:18px;margin-bottom:14px}
+.av cite{font-style:normal;font-weight:700;font-size:15px;color:var(--mut)}
+@media(min-width:860px){.av{grid-template-columns:repeat(3,1fr)}}
+/* pedido */
+.pd{display:grid;gap:30px}
+form[data-pedido]{background:var(--ink2);padding:26px}
+fieldset{border:0;margin-bottom:18px}
+legend{font-family:'Big Shoulders Display';text-transform:uppercase;font-weight:800;font-size:28px;margin-bottom:12px}
+form label{display:block}
+fieldset label{padding:13px 14px;margin-bottom:8px;box-shadow:inset 0 0 0 1px #fff3;cursor:pointer}
+fieldset label input{margin-right:10px;accent-color:var(--cu)}
+fieldset label:has(input[type=checkbox]:checked){background:var(--cu);color:var(--ink);font-weight:700}
+form label:has(:focus-visible){outline:3px solid #fff}
+form input[type=text]{width:100%;padding:14px;margin:8px 0 18px;border:0;background:#fff;color:var(--ink);font:inherit}
+[data-msg]{background:#000;padding:14px;color:#d9d6d0;font-size:15px;margin-bottom:18px}
+form .btn{display:block;text-align:center}
+@media(min-width:860px){.pd{grid-template-columns:1fr 1fr;gap:60px;align-items:start}}
+/* dúvidas */
+details{border-top:2px solid var(--ink);padding:20px 0}
+details:last-of-type{border-bottom:2px solid var(--ink)}
+summary{font-weight:700;font-size:19px;cursor:pointer}
+details p{margin-top:10px;color:var(--mut);max-width:620px}
+.faq{margin-top:30px}
+/* endereço */
+.end{padding-bottom:140px}
+.end p{color:#d9d6d0;margin:16px 0 26px;max-width:480px}
+.end .big{font-size:clamp(34px,8vw,64px)}
+footer{background:var(--ink);color:var(--mutd);font-size:14px;padding:0 0 100px}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fix.on{transform:none}
+@media(min-width:860px){.fix{left:auto;right:24px;width:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="pic"><img src="img/sacada.jpg" alt="Fechamento de sacada em vidro com perfil preto instalado pela D'Seven" width="1200" height="1000"></div>
+ <div class="in">
+  <p class="lab" data-abre="0" style="color:var(--cu)">Vidraçaria em Joinville</p>
+  <h1 data-abre="1">Vidro bem instalado, <em>do jeito que você pediu.</em></h1>
+  <p data-abre="2">A D'Seven Vidros faz fechamento de sacada, janela, porta de vidro e guarda-corpo em Joinville. Atendimento no bairro Itaum e região.</p>
+  <div class="bt" data-abre="3" data-cta-topo>
+   <a class="btn" data-btn href="https://wa.me/5547999501852?text=Oi%2C%20D'Seven!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+  </div>
+ </div>
+</header>
+<div class="nota"><div class="wrap"><b>5,0</b><span>nota no Google, com 129 avaliações de clientes de Joinville</span></div></div>
+
+<section id="servicos"><div class="wrap">
+ <p class="lab">O que a D'Seven faz</p>
+ <h2>Cinco serviços, todos com trabalho feito.</h2>
+ <div class="sv">
+  <article><div class="ph" data-entra="foto"><div class="pic"><img src="img/sacada-d.jpg" alt="Cortina de vidro fechando sacada" loading="lazy"></div></div><div class="tx"><span class="n">01</span><h3>Fechamento de sacada</h3><p>Cortina de vidro com perfil preto, fechando a sacada sem tirar a vista.</p></div></article>
+  <article><div class="ph" data-entra="foto"><div class="pic"><img src="img/varanda.jpg" alt="Fechamento de varanda em vidro" loading="lazy"></div></div><div class="tx"><span class="n">02</span><h3>Janelas e varanda</h3><p>Vidro de piso a teto na varanda e nas janelas, com perfil preto firme.</p></div></article>
+  <article><div class="ph" data-entra="foto"><div class="pic"><img src="img/porta.jpg" alt="Porta de vidro instalada" loading="lazy"></div></div><div class="tx"><span class="n">03</span><h3>Portas de vidro</h3><p>Porta de vidro com perfil preto, instalada e alinhada. Uma cliente fez uma porta e uma janela e ficou satisfeita com o resultado.</p></div></article>
+  <article><div class="ph" data-entra="foto"><div class="pic"><img src="img/escada.jpg" alt="Guarda-corpo preto em escada" loading="lazy"></div></div><div class="tx"><span class="n">04</span><h3>Guarda-corpo de escada</h3><p>Guarda-corpo em metal preto, no estilo da casa e do corrimão.</p></div></article>
+  <article><div class="ph" data-entra="foto"><div class="pic"><img src="img/cozinha.jpg" alt="Vidro preto na cozinha" loading="lazy"></div></div><div class="tx"><span class="n">05</span><h3>Vidro preto na cozinha</h3><p>Painéis de vidro preto sob medida em bancada de cozinha.</p></div></article>
+ </div>
+ <p style="margin-top:30px"><a class="btn" data-btn href="#pedido" style="background:var(--ink);color:#fff">Montar meu pedido</a></p>
+</div></section>
+
+<section class="dark" id="trabalhos"><div class="wrap">
+ <p class="lab">Trabalhos feitos</p>
+ <h2>Obras de clientes da D'Seven.</h2>
+ <div class="gal">
+  <div class="pic t"><img src="img/sacada.jpg" alt="Sacada com vidro" loading="lazy"></div>
+  <div class="pic"><img src="img/varanda-d.jpg" alt="Vidro na varanda" loading="lazy"></div>
+  <div class="pic"><img src="img/porta-d.jpg" alt="Detalhe da porta de vidro" loading="lazy"></div>
+  <div class="pic t"><img src="img/escada-d.jpg" alt="Guarda-corpo" loading="lazy"></div>
+  <div class="pic"><img src="img/cozinha-d.jpg" alt="Vidro preto" loading="lazy"></div>
+  <div class="pic"><img src="img/sacada-d.jpg" alt="Detalhe do fechamento" loading="lazy"></div>
+ </div>
+</div></section>
+
+<section id="como"><div class="wrap">
+ <p class="lab">Como funciona</p>
+ <h2>Três passos, sem complicação.</h2>
+ <div class="ps" style="color:var(--ink)">
+  <div style="border-color:var(--ink)"><b style="color:var(--cu2)">1</b><h3>Mande a mensagem</h3><p style="color:var(--mut)">Chame no WhatsApp contando o que precisa. Foto do local ajuda.</p></div>
+  <div style="border-color:var(--ink)"><b style="color:var(--cu2)">2</b><h3>Receba o orçamento</h3><p style="color:var(--mut)">A equipe passa o orçamento do serviço. Os valores a gente passa na conversa.</p></div>
+  <div style="border-color:var(--ink)"><b style="color:var(--cu2)">3</b><h3>Instalação</h3><p style="color:var(--mut)">Aprovado, a D'Seven faz o serviço na sua casa.</p></div>
+ </div>
+</div></section>
+
+<section class="dark" id="avaliacoes"><div class="wrap">
+ <p class="lab">Quem já contratou</p>
+ <h2>Quem deu 5 estrelas no Google.</h2>
+ <div class="av" style="color:var(--ink)">
+  <blockquote><p>Atendimento e instalação impecáveis, deu outra cara pro meu banheiro! Pesquisei muito antes e ele foi o mais em conta e mais ágil, orcei na terça, na quinta já instalou! Recomendo a todos!</p><cite>Daniele L., no Google</cite></blockquote>
+  <blockquote><p>excelente serviço, ótimo acabamento e o melhor atendimento de primeira, super indico</p><cite>Eni R., no Google</cite></blockquote>
+  <blockquote><p>Excelente! Atendimento via Whatsapp foi rápido e claro. Em seguida, houve a visita técnica com orçamento dentro do horário e dia combinado. Foi encomendado e agilizada a instalação antes do tempo previsto. Educação e respeito em todos os tratamentos. Todo esse percurso fez a diferença. Nós valorizamos muito esse atendimento dado às circunstâncias atuais de falta de mão de obra qualificada ou de respeito ao cliente pelas quais vivenciamos com outros profissionais. Obrigada DSeven. Com certeza, fidelizados.</p><cite>Quintal de Aprendizagem, no Google</cite></blockquote>
+ </div>
+</div></section>
+
+<section id="pedido"><div class="wrap pd">
+ <div>
+  <p class="lab">Monte o pedido</p>
+  <h2>Escolha o serviço e peça o orçamento.</h2>
+  <p style="margin-top:18px;color:var(--mut);max-width:420px">A mensagem sai pronta no WhatsApp da D'Seven. É só enviar.</p>
+ </div>
+ <div class="dark" style="padding:0">
+ <form data-pedido="5547999501852" data-oi="Oi, D'Seven! Vim pelo site e quero um orçamento de" data-verbo="pedir" data-vazio="vidro" data-fim="Pode me passar um orçamento?">
+  <fieldset><legend>Qual serviço?</legend>
+   <label><input type="checkbox" value="fechamento de sacada" checked>Fechamento de sacada</label>
+   <label><input type="checkbox" value="janela e varanda">Janelas e varanda</label>
+   <label><input type="checkbox" value="porta de vidro">Porta de vidro</label>
+   <label><input type="checkbox" value="guarda-corpo de escada">Guarda-corpo de escada</label>
+   <label><input type="checkbox" value="vidro para cozinha">Vidro para cozinha</label>
+  </fieldset>
+  <label for="det">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: Itaum, sacada de 3 metros">
+  <p data-msg aria-live="polite">Oi, D'Seven! Vim pelo site e quero um orçamento de fechamento de sacada. Pode me passar um orçamento?</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5547999501852" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <p class="lab">Dúvidas</p>
+ <h2>Perguntas comuns.</h2>
+ <div class="faq">
+  <details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp (47) 99950-1852. Conte o serviço e o bairro, e se puder mande uma foto do local.</p></details>
+  <details><summary>Onde a D'Seven atende?</summary><p>A vidraçaria fica no bairro Itaum, em Joinville, e atende clientes da cidade. Para saber se chega até o seu bairro, pergunte no WhatsApp.</p></details>
+  <details><summary>Quanto custa?</summary><p>Depende do serviço e da medida. Os valores a gente passa na conversa, no orçamento.</p></details>
+  <details><summary>Qual o horário de atendimento?</summary><p>Pergunte no WhatsApp.</p></details>
+  <details><summary>Que serviços vocês fazem?</summary><p>Fechamento de sacada, janelas e varanda, portas de vidro, guarda-corpo de escada e vidro para cozinha.</p></details>
+ </div>
+</div></section>
+
+<section class="dark end" id="onde"><div class="wrap">
+ <p class="lab">Onde fica</p>
+ <p class="big">R. Colombo, 1240<br>Itaum, Joinville - SC</p>
+ <p>CEP 89209-300. Telefone e WhatsApp (47) 99950-1852.</p>
+ <a class="btn" data-btn href="https://wa.me/5547999501852?text=Oi%2C%20D'Seven!%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div></section>
+<footer><div class="wrap"><p style="padding-top:24px">D'Seven Vidros, Joinville - SC</p></div></footer>
+<a class="btn fix" data-btn href="https://wa.me/5547999501852?text=Oi%2C%20D'Seven!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+<script>
+(function(){var f=document.querySelector('.fix');function s(){f.classList.toggle('on',window.scrollY>700)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+<script src="kit.js" defer></script>
+</body>
+</html>
